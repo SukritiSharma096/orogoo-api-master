@@ -1,0 +1,17 @@
+package com.tuespotsolutions.repository;
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.tuespotsolutions.entity.PaymentGateways;
+
+@Repository
+public interface PaymentGatwaysRespository extends JpaRepository<PaymentGateways, Long>{
+
+	List<PaymentGateways> findByStatus(boolean status);
+	long countByStatus(boolean status);
+	
+	
+}

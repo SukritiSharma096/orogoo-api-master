@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Job Matches</title>
+</head>
+
+<body>
+
+<div class="email-card" style="width: 100%; max-width: 600px; margin: auto; font-family: Arial, sans-serif;">
+    <div class="back-email" style="background-color: #27ada6; height: auto; width: 100%; border-radius: 5px; padding: 0px 2px 20px 0px;">
+        <p style="display: inline-block; position: relative; height: 30px; margin: 20px 0px 10px 20px; background-color: #06c6d1; border-radius: 3px; padding: 10px 10px 18px 10px; text-align: center;">
+            <img src="https://appts.in/jobportalEmailLogo/logoOrogoo.png" alt="Orogoo Logo" style="height: 34px; width: auto;">
+        </p>
+        <h1 style="font-size: 40px; margin: 5px 20px 0px 20px; color:#fff;">Daily Jobs Based on Your Skills</h1>
+    </div>
+
+    <div style="padding: 20px;">
+        <p>Dear <strong>{{candidateName}}</strong>,</p>
+
+        <p>We hope you're doing well. Based on your skills and experience, we've found some job opportunities that might interest you. Please find below the details of the matching jobs:</p>
+
+        <h3>Today's Matching Job Opportunities</h3>
+
+        <div style="margin-top: 20px;">
+            {{applicationsTable}}
+        </div>
+
+        <p>If you find a job that matches your skills, click the link to apply directly. If you need more job opportunities, feel free to visit our platform.</p>
+
+        <p>Best regards,</p>
+        <p>The OROGOO Team</p>
+    </div>
+
+    <div style="background-color: #000; padding: 10px; text-align: center; color: white;">
+        <p>© 2024 OROGOO. All rights reserved.</p>
+    </div>
+</div>
+
+</body>
+
+</html>

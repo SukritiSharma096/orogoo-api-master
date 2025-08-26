@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="cancelled-card" style=" display: flex; justify-content: center;  align-items: center; ">
+        <div style=" width: 100%; ">
+            <div class="back-email"
+                style="background-color: #27ada6; height: auto;  width: 100%; border-radius: 5px; padding: 0px 2px 20px 0px;">
+                <p style="display: inline-block; position: relative;  height: 30px; margin: 20px 0px 10px 20px;  background-color: #06c6d1;  border-radius: 3px; padding: 10px 10px 18px 10px ;
+                text-align: center;"> <img src="{{LOGO_PATH}}" alt=""
+                        style="height: 40px;  width: 100%;"></p>
+                <h1 style="font-size: 50px; margin: 5px 20px 0px 20px; color:#fff">Reminder about your interview</h1>
+            </div>
+            <div class="day-email"
+                style=" background-color: #d1fedb;  margin: 20px 0px 0px 0px; padding: 20px 20px 20px 20px;">
+                <h3 style="margin: 5px 20px 0px 20px;">Kindly join the interview with below link.</h3>
+
+                <h3 style="margin: 5px 20px 0px 20px;">Note :- Joining within 15 min </h3>
+                <br>
+
+                <a href=${link}> <button class="btn" style="height: 40px; border: none;  font-size: 14px;  background: #06c6d1; cursor: pointer;
+                color: #ffffff; margin: 5px 20px 0px 20px; padding: 10px 15px;">
+                        JOIN INTERVIEW </button></a>
+            </div>
+
+            <div class="text-email" style="padding: 20px 20px 20px 20px; ">
+                <h1>Hello ${name},</h1>
+                <p>We are pleased to remind you of your upcoming interview with Orogoo. The online General Interview is
+                    scheduled.</p>
+
+                <h4 style="margin: 5px 0px 2px 0px"> Be ready for the interview:</h4>
+                <p style="margin: 0px 0px 0px 0px">Please go through the checklist to make sure you are prepared for the
+                    interview.</p>
+                <ul>
+                    <li style="margin: 5px 0px 10px 0px;"><b>A stable internet connection, as well as working speakers,
+                            microphone and a webcam, are
+                            required.</b></li>
+                    <li style="margin: 5px 0px 10px 0px;"><b>Per our regular practice, please plan for this to be a
+                            video interview. By accepting and
+                            joining, you agree to participate via video and that the interview may be recorded. You also
+                            agree to the terms of <span
+                                style="color: rgb(0, 179, 255); text-decoration: underline;">Orogoo's Applicant Privacy
+                                Notice</span> and supplementary <span
+                                style="color: rgb(0, 179, 255); text-decoration: underline;">Video Recording
+                                Notice.</span></b>
+                    </li>
+                </ul>
+                <h6 style="font-size: 14px; margin: 5px 0px 2px 0px;">To join the interview:</h6>
+                <ol style="margin: 5px 0px 2px 0px;">
+                    <li style="margin: 5px 0px 10px 0px; font-size: 14px;"> Click Join interview</li>
+                    <li style="margin: 5px 0px 10px 0px; font-size: 14px;"> Check the box if you consent to media
+                        recording and use of a webcam during the interview.</li>
+                    <li style="margin: 5px 0px 10px 0px; font-size: 14px;"> Click “Connect”.</li>
+                </ol>
+                <p style="margin: 5px 0px 0px 0px; font-size: 15px;">Wish you all the best!</p>
+                <p style="margin: 0px 0px 10px 0px; font-size: 14px;">The Orogoo Team</p>
+
+
+
+                <h4 style="margin: 0px 0px 10px 0px; display:none">Support</h4>
+                <p style="margin: 0px 0px 10px 0px; font-size: 14px;  display:none"><span
+                        style="color: rgb(0, 179, 255); text-decoration: underline;">Troubleshooting Guide</span> - in
+                    case of connecting troubles.</p>
+
+                <p style="margin: 0px 0px 10px 0px; font-size: 14px;  display:none"><span
+                        style="color: rgb(0, 179, 255); text-decoration: underline;">nino_gunava@epam.com
+                    </span>- if any questions arise or assistance required.</p>
+
+
+
+            </div>
+            <div style="background-color: #000; height: 50px; text-align: center; margin: 20px 0px 0px 0px;">
+                <p style="color: #fff; font-size: 14px; padding: 20px 0px 0px 0px;">© 2023 Orogoo Systems. All
+                    rights reserved.</p>
+            </div>
+        </div>
+
+</body>
+
+</html>

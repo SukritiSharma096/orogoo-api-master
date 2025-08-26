@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="cancelled-card" style=" display: flex; justify-content: center;  align-items: center; ">
+        <div style=" width: 100%; ">
+            <div class="back-email"
+                style="background-color: #27ada6; height: auto;  width: 100%; border-radius: 5px; padding: 0px 2px 20px 0px;">
+                <p style="display: inline-block; position: relative;  height: 30px; margin: 20px 0px 10px 20px;  background-color: #06c6d1;  border-radius: 3px; padding: 10px 10px 18px 10px ;
+                text-align: center;"> <img src="{{LOGO_PATH}}" alt=""
+                        style="height: 40px;  width: 100%;"></p>
+                <h1 style="font-size: 40px; margin: 5px 20px 0px 20px;color:#fff">Top Candidates for Your ${jobTitle}</h1>
+            </div>
+
+            <div class="text-cancelled" style="margin: 30px 0px 5px 0px; padding: 0px 20px 0px 20px;">
+               
+
+                   <p style="margin: 20px 0px 30px 0px; font-size: 15px;">
+                   	Dear <b>Team</b>, 
+                    <br><br>
+                    Greatings of the day from <a href="https://www.orogoo.com/#/login">Orogoo!</a>
+                    <br><br><br>
+
+                   We take pride in being a top HR consulting firm, fully equipped to assist with your needs. We're ready to provide you with resources on a cost-effective basis and we have several highly skilled candidates who match your needs and are eager to work on the current opening   <b>${jobTitle}</b>.
+                   
+ <br><br>
+ 
+ Attached is the refined list of candidate resumes for your review. Should you require more tailored profiles, we encourage you to register your company on <a href="https://www.orogoo.com/#/home">Orogoo!</a> for access to a broader range of qualified candidates. For more relevant profiles you can register your company on 
+ <a href="https://www.orogoo.com/#/home">Orogoo!</a> <br><br>
+ 
+ For Registering the company on Orogoo  
+ <a href="https://www.orogoo.com/#/home/companySignUp">click here</a>. 
+ 
+ <br>
+<br>
+Thank you for considering Orogoo for your hiring needs. We look forward to assisting you in finding the perfect candidate for your team.
+                   </p>
+
+<br><br>
+                   <hr>
+                   <p style="margin: 10px 0px 0px 0px; font-size: 15px;">Best regards,</p>
+                     <p>The OROGOO Team</p>
+					
+                    
+            </div>
+            <div style="background-color: #000; height: 50px; text-align: center; margin: 30px 0px 0px 0px;">
+                <p style="color: #fff; font-size: 14px; padding: 20px 0px 0px 0px;">© 2024 OROGOO. All
+                    rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

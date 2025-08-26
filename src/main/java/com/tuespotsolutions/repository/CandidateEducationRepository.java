@@ -1,0 +1,17 @@
+package com.tuespotsolutions.repository;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.tuespotsolutions.entity.Candidate;
+import com.tuespotsolutions.entity.CandidateEducation;
+
+@Repository
+public interface CandidateEducationRepository extends JpaRepository<CandidateEducation, Long>{
+	
+	public List<CandidateEducation> findByCandidate(Candidate candidate);
+	List<CandidateEducation> findByCandidateId (Long candidateId);
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Solutions</title>
+</head>
+<body>
+	 <div class="prove" style="height: 700px; display: flex; justify-content: center;  align-items: center;  position: relative;">
+	    <div class="prove-code" style="  height: 300px;  width: 30%;  border-radius: 20px;  box-shadow: 0 0.5rem 1rem #0000001a; text-align: center;">
+	        <p class="signer" style=" margin: 60px 0px 0px 0px; color: red;">No Replay For This Mail</p>
+	        <h1>OTP</h1>
+	        <h3><small>Your orogoo verification OTP Code</small></h3>
+	        <h3><small>${OTP}</small></h3>
+	    </div>
+	</div>
+</body>
+</html>

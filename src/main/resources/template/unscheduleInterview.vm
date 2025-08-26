@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="cancelled-card" style=" display: flex; justify-content: center;  align-items: center; ">
+        <div style=" width: 100%; ">
+            <div class="back-email"
+                style="background-color: #27ada6; height: auto;  width: 100%; border-radius: 5px; padding: 0px 2px 20px 0px;">
+                <p style="display: inline-block; position: relative;  height: 30px; margin: 20px 0px 10px 20px;  background-color: #06c6d1;  border-radius: 3px; padding: 10px 10px 18px 10px ;
+                text-align: center;"> <img src="{{LOGO_PATH}}" alt="" style="height: 40px;  width: 100%;"></p>
+				<h1 style="font-size: 40px; margin: 5px 20px 0px 20px; color:#ffF;">Interview has been cancelled</h1>
+            </div>
+
+            <div class="text-cancelled" style="padding: 20px 20px 20px 20px; ">
+                <h1>Hello ${name},</h1>
+                <p>Thank you for your interest in becoming a part of the OROGOO team! Your General Interview has been
+                    cancelled.</p>
+
+                <p style="margin: 30px 0px 5px 0px; font-size: 15px;">We'll contact you soon to reschedule.</p>
+                <p style="margin: 0px 0px 10px 0px; padding: 0px 0px 50px 0px; font-size: 14px; border-bottom: 1px solid #ccc;">The OROGOO Team</p>
+
+            </div>
+            <div style="background-color: #000; height: 50px; text-align: center; margin: 30px 0px 0px 0px;">
+                <p style="color: #fff; font-size: 14px; padding: 20px 0px 0px 0px;">© 2023 OROGOO Systems. All
+                    rights reserved.</p>
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+
+</html>
