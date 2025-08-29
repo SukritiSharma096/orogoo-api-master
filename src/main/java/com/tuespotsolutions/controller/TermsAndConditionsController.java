@@ -1,5 +1,6 @@
 package com.tuespotsolutions.controller;
 
+
 import com.tuespotsolutions.models.TermsAndConditionsRequest;
 import com.tuespotsolutions.models.TermsAndConditionsResponse;
 import com.tuespotsolutions.service.TermsAndConditionsService;
@@ -12,6 +13,7 @@ import java.util.List;
 @RestController
 @CrossOrigin(origins = "*")
 @RequestMapping("/api/termsAndConditions")
+
 public class TermsAndConditionsController {
 
     @Autowired
@@ -48,5 +50,3 @@ public class TermsAndConditionsController {
     }
 
 }
-
-

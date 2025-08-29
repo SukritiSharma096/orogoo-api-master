@@ -8,7 +8,6 @@ import java.util.List;
 
 @Service
 public interface TermsAndConditionsService {
-
     TermsAndConditionsResponse createTerms(TermsAndConditionsRequest request);
 
     TermsAndConditionsResponse updateTerms(Long id,TermsAndConditionsRequest request);
@@ -16,5 +15,7 @@ public interface TermsAndConditionsService {
     void deleteTerms(Long id);
 
     List<TermsAndConditionsResponse> getAllTerms();
+
+
 
 }
