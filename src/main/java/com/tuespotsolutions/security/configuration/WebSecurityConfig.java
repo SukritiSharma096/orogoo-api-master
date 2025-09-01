@@ -35,7 +35,7 @@ public class WebSecurityConfig {
 			"/job/post/test", "/company/registerWithoutOtp", "api/v1/numberverification/**",
 			"/job/for/companypanel/joblist/by/**", "/job/list/for/socialmedia/**", "job/home/page/search/**", "api/v2/job/home/page/search/**",
 			"/filter/v2/filterlist/with/jobcount/by/**","api/v2/filter/jobs/**","/home/candidate/top10/**","about-us/sections","/api/payment/response",
-			"api/payment/checkStatus", "/api/payment/status/**"
+			"api/payment/checkStatus", "api/privacyAndPolicy/public", "/api/payment/status/**"
 
 	};
 
